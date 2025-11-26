@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: med amine yakoubi 
 🔭 I’m currently working on<br><br>Full-stack web projects using NODE.JS, JavaScript, MySQL, React.js<br><br>Power BI dashboards and ETL workflows<br><br>💼 I’m looking for a PFE internship in<br><br>Full-Stack Web Development<br><br>Back-End Development<br><br>Software Development (PHP / JavaScript / Node.js)<br><br>🌱 I’m currently learning<br><br>Advanced React.js<br><br>Node.js & REST API development<br><br>Database architecture & optimization<br><br>Clean code and Git workflow best practices<br><br>🧠 Technical Skills<br><br>Languages: JavaScript, TypeScript, PHP, Python, SQL, Java, C,<br><br>Frameworks: React.js, Node.js, Bootstrap<br><br>Databases: MySQL, MongoDB<br><br>Tools: Git, GitHub, Power BI, Excel<br><br>💬 Ask me about<br><br>Building complete web apps<br><br>MVC architecture & database modeling<br><br>Power BI dashboards and BI workflows<br><br>
 
 
